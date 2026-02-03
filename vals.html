@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine 💕</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        background: #fff;
+        padding: 35px 30px;
+        border-radius: 22px;
+        text-align: center;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+        width: 320px;
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        color: #ff3b6f;
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #666;
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    img {
+        width: 170px;
+        margin-bottom: 25px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    button {
+        padding: 12px;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+    }
+
+    .yes {
+        background: linear-gradient(135deg, #ff4d6d, #ff6f91);
+        color: white;
+    }
+
+    .yes-babee {
+        background: white;
+        color: #ff4d6d;
+        border: 2px solid #ff4d6d;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(255,77,109,0.4);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Will you be my Valentine, darling? 💘</h1>
+    <p>You already have my heart 💕</p>
+
+    <!-- Love GIF -->
+    <img src="https://media.giphy.com/media/l4FGuhL4U2WyjdkaY/giphy.gif" alt="Love GIF">
+
+    <div class="buttons">
+        <button class="yes" onclick="alert('Yay! 💖 You made my day!')">
+            Yes 💕
+        </button>
+
+        <button class="yes-babee" onclick="alert('YES BABEEE 😍💘 I’m so happy!')">
+Yes, babee 😘
+        </button>
+    </div>
+</div>
+
+</body>
+</html>
